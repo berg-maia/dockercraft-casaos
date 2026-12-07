@@ -2,7 +2,7 @@ name: wordcraft
 
 services:
   wordcraft:
-    image: ghcr.io/berg-maia/wordcraft-web:0.20.1
+    image: ghcr.io/berg-maia/wordcraft-web:0.20.2
     container_name: wordcraft
     restart: unless-stopped
     ports:
@@ -61,8 +61,8 @@ x-casaos:
   website: https://getartcraft.com/apps/wordcraft
   repo: https://github.com/storytold/wordcraft
   support: https://github.com/storytold/wordcraft/issues
-  version: "0.20.1"
-  update_at: "2026-12-04"
+  version: "0.20.2"
+  update_at: "2026-12-07"
   index: /
   port_map: "8773"
   scheme: http
