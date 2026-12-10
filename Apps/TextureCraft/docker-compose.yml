@@ -2,7 +2,7 @@ name: texturecraft
 
 services:
   texturecraft:
-    image: ghcr.io/berg-maia/texturecraft-web:0.7.2
+    image: ghcr.io/berg-maia/texturecraft-web:0.7.3
     container_name: texturecraft
     restart: unless-stopped
     ports:
@@ -61,8 +61,8 @@ x-casaos:
   website: https://getartcraft.com/apps/texturecraft
   repo: https://github.com/storytold/texturecraft
   support: https://github.com/storytold/texturecraft/issues
-  version: "0.7.2"
-  update_at: "2026-12-08"
+  version: "0.7.3"
+  update_at: "2026-12-10"
   index: /
   port_map: "8779"
   scheme: http
