@@ -2,7 +2,7 @@ name: photocraft
 
 services:
   photocraft:
-    image: ghcr.io/berg-maia/photocraft-web:0.24.6
+    image: ghcr.io/berg-maia/photocraft-web:0.25.0
     container_name: photocraft
     restart: unless-stopped
     ports:
@@ -73,8 +73,8 @@ x-casaos:
   website: https://getartcraft.com/apps/photocraft
   repo: https://github.com/storytold/photocraft
   support: https://github.com/storytold/photocraft/issues
-  version: "0.24.6"
-  update_at: "2026-12-10"
+  version: "0.25.0"
+  update_at: "2026-12-28"
   index: /
   port_map: "8765"
   scheme: http
